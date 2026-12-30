@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "kofta-molochna-zi-smuzhkamy",
+   "title": "Кофта молочна зі смужками",
+   "sku": "IG-DdlP5dAjkVT",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Трикотаж.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DdlP5dAjkVT/)",
+   "image": "media/kofta-molochna.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

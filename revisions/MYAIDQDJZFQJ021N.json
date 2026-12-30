@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "kofta-korychneva-na-zastibkakh",
+   "title": "Кофта коричнева на застібках",
+   "sku": "IG-DdnnjdUDsmP",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Трикотаж.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DdnnjdUDsmP/)",
+   "image": "media/kofta-korychneva.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

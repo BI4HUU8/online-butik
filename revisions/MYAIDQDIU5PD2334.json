@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "svetr-st-moritz",
+   "title": "Светр St. Moritz",
+   "sku": "IG-DgX-XbsjpYx",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Червоний, з малюнком.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DgX-XbsjpYx/)",
+   "image": "media/sweater-st-moritz.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

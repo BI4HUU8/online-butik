@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "svetr-kid-mohair",
+   "title": "Светр Kid Mohair",
+   "sku": "IG-DezgjzbOPlv",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Єдиний розмір 48/52.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DezgjzbOPlv/)",
+   "image": "media/mokher-rozhevyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "48-52",
+     "name": "48/52",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

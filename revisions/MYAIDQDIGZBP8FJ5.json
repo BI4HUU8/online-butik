@@ -1,0 +1,21 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "svetr-siryi-reliefnyi",
+   "title": "Светр сірий рельєфний",
+   "sku": "IG-DgX5vF1Dm9h",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Розмір уточнюйте.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DgX5vF1Dm9h/)",
+   "image": "media/sweater-siryi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG"
+  },
+  "note": "наповнення: products.csv"
+ }
+]

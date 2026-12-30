@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "spidnytsia-bordova-na-zapakh",
+   "title": "Спідниця бордова на запах",
+   "sku": "IG-DgIWRMYOKJK",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "З пряжкою на поясі.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DgIWRMYOKJK/)",
+   "image": "media/spidnytsia-shkiriana.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYAIDQDF6FMC2UC5",
+   "variants": [
+    {
+     "id": "46-48",
+     "name": "46–48",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "svetr-blakytnyi-vilnoho-kroiu",
+   "title": "Светр блакитний вільного крою",
+   "sku": "IG-DfJ6AKDjlYi",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Розмір уточнюйте.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DfJ6AKDjlYi/)",
+   "image": "media/sweater-blakytnyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG"
+  },
+  "note": "наповнення: products.csv"
+ }
+]

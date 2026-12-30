@@ -1,0 +1,21 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "holf-iz-korotkym-rukavom",
+   "title": "Гольф із коротким рукавом",
+   "sku": "IG-De6Lp5gDv4e",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Різні кольори. Розмір уточнюйте.\n\n[Дивитися в Instagram](https://www.instagram.com/p/De6Lp5gDv4e/)",
+   "image": "media/holfy-kolory.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG"
+  },
+  "note": "наповнення: products.csv"
+ }
+]

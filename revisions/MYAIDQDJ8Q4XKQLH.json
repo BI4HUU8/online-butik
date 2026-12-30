@@ -1,0 +1,63 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "dzhynsy-shyroki",
+   "title": "Джинси широкі",
+   "sku": "IG-DeJhywCO2gq",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Два відтінки синього.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DeJhywCO2gq/)",
+   "image": "media/dzhynsy.jpg",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFN5EYWMX4Q",
+   "variants": [
+    {
+     "id": "xs",
+     "name": "XS",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "s",
+     "name": "S",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "m",
+     "name": "M",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "l",
+     "name": "L",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "xl",
+     "name": "XL",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

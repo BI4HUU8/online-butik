@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:09:05.120Z",
+  "data": {
+   "slug": "kofta-z-komirom-u-smuzhku",
+   "title": "Кофта з коміром у смужку",
+   "sku": "IG-DeBYq_8OCKu",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "[Дивитися в Instagram](https://www.instagram.com/p/DeBYq_8OCKu/)",
+   "image": "media/kofta-blakytna.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "xl",
+     "name": "XL",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]
