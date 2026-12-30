@@ -3391,7 +3391,7 @@
    "slug": "home",
    "title": "Головна",
    "status": "published",
-   "updated": "2026-12-30T17:14:13.000Z",
+   "updated": "2026-12-30T19:09:20.000Z",
    "published": "2026-12-30T17:04:35.980Z",
    "deleted": null,
    "blocks": [
@@ -3403,7 +3403,7 @@
       "headline": "Online_butik",
       "subheadline": "Жіночий одяг: трикотаж, джинси, спідниці, куртки. Ціну й наявність уточнюйте в Instagram.",
       "primary_cta_label": "Дивитися одяг",
-      "primary_cta_url": "#odiah",
+      "primary_cta_url": "/shop",
       "centered": true,
       "secondary_cta_label": "Написати в Instagram",
       "secondary_cta_url": "https://www.instagram.com/online_butik_95/",
@@ -3417,127 +3417,19 @@
      "values": {
       "headline": "Категорії",
       "subheadline": "",
-      "anchor_id": "bez-katehorii"
+      "anchor_id": ""
      }
     },
     {
      "_type": "shop_products",
      "_key": "products",
-     "summary": "Товари",
+     "summary": "Одяг",
      "values": {
-      "headline": "Товари",
+      "headline": "Одяг",
       "subheadline": "",
       "category_slug": "",
       "limit": 24,
-      "anchor_id": "bez-tovariv"
-     }
-    },
-    {
-     "_type": "marketing_cards",
-     "_key": "6p1c9u4h",
-     "summary": "Одяг",
-     "values": {
-      "cards": [
-       {
-        "image": "media/lonh-merezhyvo.jpg",
-        "title": "Лонгслів мереживний",
-        "label": "Розмір універсальний",
-        "description": "Різні кольори",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DhkPYiTh4Vy/"
-       },
-       {
-        "image": "media/sweater-st-moritz.webp",
-        "title": "Светр St. Moritz",
-        "label": "Розмір універсальний",
-        "description": "Червоний, з малюнком",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DgX-XbsjpYx/"
-       },
-       {
-        "image": "media/sweater-siryi.webp",
-        "title": "Светр сірий рельєфний",
-        "label": "Розмір уточнюйте",
-        "description": "",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DgX5vF1Dm9h/"
-       },
-       {
-        "image": "media/spidnytsia-shkiriana.webp",
-        "title": "Спідниця бордова на запах",
-        "label": "Розмір 46–48",
-        "description": "З пряжкою на поясі",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DgIWRMYOKJK/"
-       },
-       {
-        "image": "media/sweater-blakytnyi.webp",
-        "title": "Светр блакитний вільного крою",
-        "label": "Розмір уточнюйте",
-        "description": "",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DfJ6AKDjlYi/"
-       },
-       {
-        "image": "media/holfy-kolory.webp",
-        "title": "Гольф із коротким рукавом",
-        "label": "Розмір уточнюйте",
-        "description": "Різні кольори",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/De6Lp5gDv4e/"
-       },
-       {
-        "image": "media/mokher-rozhevyi.webp",
-        "title": "Светр Kid Mohair",
-        "label": "Розмір єдиний 48/52",
-        "description": "",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DezgjzbOPlv/"
-       },
-       {
-        "image": "media/kurtky.webp",
-        "title": "Куртка з коміром",
-        "label": "Універсальний, до 50",
-        "description": "Рукави з підворотом у смужку, різні кольори",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DeljIJSOFYd/"
-       },
-       {
-        "image": "media/dzhynsy.jpg",
-        "title": "Джинси широкі",
-        "label": "Розміри XS, S, M, L, XL",
-        "description": "Два відтінки синього",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DeJhywCO2gq/"
-       },
-       {
-        "image": "media/kofta-blakytna.webp",
-        "title": "Кофта з коміром у смужку",
-        "label": "Розмір XL",
-        "description": "",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DeBYq_8OCKu/"
-       },
-       {
-        "image": "media/kofta-korychneva.webp",
-        "title": "Кофта коричнева на застібках",
-        "label": "Розмір універсальний",
-        "description": "Трикотаж",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DdnnjdUDsmP/"
-       },
-       {
-        "image": "media/kofta-molochna.webp",
-        "title": "Кофта молочна зі смужками",
-        "label": "Розмір універсальний",
-        "description": "Трикотаж",
-        "link_label": "Дивитися в Instagram",
-        "link_url": "https://www.instagram.com/p/DdlP5dAjkVT/"
-       }
-      ],
-      "anchor_id": "odiah",
-      "headline": "Одяг",
-      "subheadline": ""
+      "anchor_id": "odiah"
      }
     },
     {
@@ -4455,7 +4347,7 @@
    "items": [
     {
      "label": "Одяг",
-     "url": "/#odiah",
+     "url": "/shop",
      "type": "custom",
      "classes": ""
     },
@@ -4473,7 +4365,7 @@
    "items": [
     {
      "label": "Одяг",
-     "url": "/#odiah",
+     "url": "/shop",
      "type": "custom",
      "classes": ""
     },
@@ -4884,7 +4776,7 @@
   "fontBody": "",
   "fontSizeBase": 0,
   "glows": true,
-  "customCss": "/* Порожні блоки каталогу: прибрати ці рядки, коли зʼявляться товари з цінами */\n#bez-katehorii, #bez-tovariv { display: none; }\n#odiah .media { aspect-ratio: 4 / 5; }",
+  "customCss": "",
   "bgLight": "",
   "bgDark": "",
   "surfaceLight": "",
