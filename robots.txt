@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bi4huu8.github.io/online-butik/sitemap.xml
