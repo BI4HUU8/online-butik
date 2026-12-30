@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:20:51.454Z",
+  "data": {
+   "slug": "holf-odnotonnyi",
+   "title": "Гольф однотонний",
+   "sku": "IG-DclBqDfOSTu",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Різні кольори.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DclBqDfOSTu/)",
+   "image": "media/rozmir-universalnyi-2.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]

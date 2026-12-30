@@ -4222,6 +4222,99 @@
      "inStock": true
     }
    ]
+  },
+  {
+   "id": "MYAISVDYRW64WOQL",
+   "slug": "losyny-zi-shtrypkamy",
+   "title": "Лосини зі штрипками",
+   "status": "published",
+   "sku": "IG-DddwGFtuboY",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Різні кольори.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DddwGFtuboY/)",
+   "image": "media/ig-dddwgftuboy.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFN5EYWMX4Q",
+   "created": "2026-12-30T19:20:51.430Z",
+   "updated": "2026-12-30T19:20:51.430Z",
+   "published": "2026-12-30T19:20:51.430Z",
+   "deleted": null,
+   "variants": [
+    {
+     "id": "44-46",
+     "name": "44–46",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MYAISVE0XT1E221U",
+   "slug": "zhylet-dovhyi-azhurnyi",
+   "title": "Жилет довгий ажурний",
+   "status": "published",
+   "sku": "IG-DcrIqvpDs4h",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "З бахромою, на завʼязці.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DcrIqvpDs4h/)",
+   "image": "media/rozmir-universalnyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "created": "2026-12-30T19:20:51.430Z",
+   "updated": "2026-12-30T19:20:51.430Z",
+   "published": "2026-12-30T19:20:51.430Z",
+   "deleted": null,
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MYAISVE0QUT3EYEJ",
+   "slug": "holf-odnotonnyi",
+   "title": "Гольф однотонний",
+   "status": "published",
+   "sku": "IG-DclBqDfOSTu",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Різні кольори.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DclBqDfOSTu/)",
+   "image": "media/rozmir-universalnyi-2.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFNXEVJ3IGG",
+   "created": "2026-12-30T19:20:51.430Z",
+   "updated": "2026-12-30T19:20:51.430Z",
+   "published": "2026-12-30T19:20:51.430Z",
+   "deleted": null,
+   "variants": [
+    {
+     "id": "universalnyi",
+     "name": "Універсальний",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
   }
  ],
  "categories": [

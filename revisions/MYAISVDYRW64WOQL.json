@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-30T19:20:51.454Z",
+  "data": {
+   "slug": "losyny-zi-shtrypkamy",
+   "title": "Лосини зі штрипками",
+   "sku": "IG-DddwGFtuboY",
+   "price": null,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Різні кольори.\n\n[Дивитися в Instagram](https://www.instagram.com/p/DddwGFtuboY/)",
+   "image": "media/ig-dddwgftuboy.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MYADXNFN5EYWMX4Q",
+   "variants": [
+    {
+     "id": "44-46",
+     "name": "44–46",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: products.csv"
+ }
+]
