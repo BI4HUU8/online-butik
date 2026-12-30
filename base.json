@@ -3389,7 +3389,7 @@
    "slug": "home",
    "title": "Головна",
    "status": "published",
-   "updated": "2026-12-30T17:11:04.000Z",
+   "updated": "2026-12-30T17:14:13.000Z",
    "published": "2026-12-30T17:04:35.980Z",
    "deleted": null,
    "blocks": [
@@ -3414,7 +3414,8 @@
      "summary": "Категорії",
      "values": {
       "headline": "Категорії",
-      "subheadline": ""
+      "subheadline": "",
+      "anchor_id": "bez-katehorii"
      }
     },
     {
@@ -3425,7 +3426,8 @@
       "headline": "Товари",
       "subheadline": "",
       "category_slug": "",
-      "limit": 24
+      "limit": 24,
+      "anchor_id": "bez-tovariv"
      }
     },
     {
@@ -3533,7 +3535,7 @@
       ],
       "anchor_id": "odiah",
       "headline": "Одяг",
-      "subheadline": "Сподобалася річ — відкрийте допис і напишіть нам."
+      "subheadline": ""
      }
     },
     {
@@ -3558,7 +3560,7 @@
        }
       ],
       "headline": "Як замовити",
-      "subheadline": "Ціну, розмір і наявність підкажемо в особистих повідомленнях."
+      "subheadline": ""
      }
     }
    ]
@@ -4064,14 +4066,14 @@
    "label": "Верх сайту",
    "items": [
     {
-     "label": "Головна",
-     "url": "/",
-     "type": "page",
+     "label": "Одяг",
+     "url": "/#odiah",
+     "type": "custom",
      "classes": ""
     },
     {
-     "label": "Одяг",
-     "url": "/#odiah",
+     "label": "Контакти",
+     "url": "/contact",
      "type": "custom",
      "classes": ""
     }
@@ -4494,7 +4496,7 @@
   "fontBody": "",
   "fontSizeBase": 0,
   "glows": true,
-  "customCss": "",
+  "customCss": "/* Порожні блоки каталогу: прибрати ці рядки, коли зʼявляться товари з цінами */\n#bez-katehorii, #bez-tovariv { display: none; }\n#odiah img { aspect-ratio: 4 / 5; height: auto; width: 100%; object-fit: cover; }",
   "bgLight": "",
   "bgDark": "",
   "surfaceLight": "",
