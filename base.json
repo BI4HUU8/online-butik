@@ -4496,7 +4496,7 @@
   "fontBody": "",
   "fontSizeBase": 0,
   "glows": true,
-  "customCss": "/* Порожні блоки каталогу: прибрати ці рядки, коли зʼявляться товари з цінами */\n#bez-katehorii, #bez-tovariv { display: none; }\n#odiah img { aspect-ratio: 4 / 5; height: auto; width: 100%; object-fit: cover; }",
+  "customCss": "/* Порожні блоки каталогу: прибрати ці рядки, коли зʼявляться товари з цінами */\n#bez-katehorii, #bez-tovariv { display: none; }\n#odiah .media { aspect-ratio: 4 / 5; }",
   "bgLight": "",
   "bgDark": "",
   "surfaceLight": "",
