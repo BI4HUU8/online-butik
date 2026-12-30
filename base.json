@@ -3387,7 +3387,7 @@
    "slug": "home",
    "title": "Головна",
    "status": "published",
-   "updated": "2026-12-30T17:04:35.980Z",
+   "updated": "2026-12-30T17:09:54.301Z",
    "published": "2026-12-30T17:04:35.980Z",
    "deleted": null,
    "blocks": [
@@ -3421,6 +3421,38 @@
       "subheadline": "",
       "category_slug": "",
       "limit": 24
+     }
+    },
+    {
+     "_type": "marketing_cards",
+     "_key": "6p1c9u4h",
+     "summary": "",
+     "values": {
+      "cards": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ]
+     }
+    },
+    {
+     "_type": "marketing_contact",
+     "_key": "nu9hfs4h",
+     "summary": "",
+     "values": {
+      "options": [
+       {},
+       {}
+      ]
      }
     }
    ]

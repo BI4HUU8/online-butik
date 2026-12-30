@@ -1,0 +1,116 @@
+[
+ {
+  "at": "2026-12-30T17:09:54.302Z",
+  "data": {
+   "slug": "home",
+   "title": "Головна",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "hero",
+     "summary": "Online_butik",
+     "values": {
+      "headline": "Online_butik",
+      "subheadline": "Жіночий одяг: трикотаж, джинси, спідниці, куртки",
+      "primary_cta_label": "До каталогу",
+      "primary_cta_url": "/shop",
+      "centered": true
+     }
+    },
+    {
+     "_type": "shop_categories",
+     "_key": "categories",
+     "summary": "Категорії",
+     "values": {
+      "headline": "Категорії",
+      "subheadline": ""
+     }
+    },
+    {
+     "_type": "shop_products",
+     "_key": "products",
+     "summary": "Товари",
+     "values": {
+      "headline": "Товари",
+      "subheadline": "",
+      "category_slug": "",
+      "limit": 24
+     }
+    },
+    {
+     "_type": "marketing_cards",
+     "_key": "6p1c9u4h",
+     "summary": "",
+     "values": {
+      "cards": [
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {},
+       {}
+      ]
+     }
+    },
+    {
+     "_type": "marketing_contact",
+     "_key": "nu9hfs4h",
+     "summary": "",
+     "values": {
+      "options": [
+       {},
+       {}
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "at": "2026-12-30T17:04:35.980Z",
+  "data": {
+   "slug": "home",
+   "title": "Головна",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "hero",
+     "summary": "Online_butik",
+     "values": {
+      "headline": "Online_butik",
+      "subheadline": "Жіночий одяг: трикотаж, джинси, спідниці, куртки",
+      "primary_cta_label": "До каталогу",
+      "primary_cta_url": "/shop",
+      "centered": true
+     }
+    },
+    {
+     "_type": "shop_categories",
+     "_key": "categories",
+     "summary": "Категорії",
+     "values": {
+      "headline": "Категорії",
+      "subheadline": ""
+     }
+    },
+    {
+     "_type": "shop_products",
+     "_key": "products",
+     "summary": "Товари",
+     "values": {
+      "headline": "Товари",
+      "subheadline": "",
+      "category_slug": "",
+      "limit": 24
+     }
+    }
+   ]
+  }
+ }
+]
